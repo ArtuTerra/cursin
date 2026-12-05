@@ -1,0 +1,11 @@
+ALUNO: Arthur Figueiredo Terra
+PROJETO: CursIn - Plataforma de Cursos Online
+
+URL DA APLICAÇÃO PUBLICADA:
+https://...
+
+REPOSITÓRIO GITHUB:
+https://github.com/ArtuTerra/cursin
+
+VÍDEO NO YOUTUBE — NÃO LISTADO:
+https://youtu.be/...
