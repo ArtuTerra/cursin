@@ -1,0 +1,10 @@
+# deps / build
+node_modules/
+dist/
+frontend/dist/
+.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+.DS_Store
+*.log

@@ -1,0 +1,17 @@
+# Dependências e build (também ignorados na raiz do repositório)
+node_modules
+dist
+dist-ssr
+*.local
+
+# Segredos: copie .env.example para .env e preencha localmente
+.env
+.env.local
+.env.*.local
+
+# Logs e editor
+*.log
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
