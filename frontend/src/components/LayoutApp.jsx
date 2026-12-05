@@ -68,7 +68,7 @@ export default function LayoutApp() {
           className={`${menuAberto ? 'flex' : 'hidden'} mx-auto w-full max-w-5xl flex-col gap-4 px-4 pb-4 md:flex md:flex-row md:items-center md:justify-between`}
         >
           <div className="flex flex-col gap-2 md:flex-row md:flex-wrap md:items-center">
-            <NavLink to="/cursos" end className={classeAba} onClick={fecharMenu}>
+            <NavLink to="/cursos" className={classeAba} onClick={fecharMenu}>
               Cursos
             </NavLink>
             <NavLink to="/minhas-matriculas" className={classeAba} onClick={fecharMenu}>

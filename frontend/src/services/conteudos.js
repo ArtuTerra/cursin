@@ -25,7 +25,13 @@ export async function listarConteudosAdmin() {
     .order('ordem')
 
   if (error) throw error
-  return data ?? []
+  return (data ?? []).slice().sort((a, b) => {
+    const cursoA = a.cursos?.titulo ?? ''
+    const cursoB = b.cursos?.titulo ?? ''
+    const porCurso = cursoA.localeCompare(cursoB, 'pt-BR')
+    if (porCurso !== 0) return porCurso
+    return Number(a.ordem) - Number(b.ordem)
+  })
 }
 
 export async function buscarConteudo(id) {

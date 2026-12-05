@@ -240,10 +240,18 @@ export default function CursoDetalhePage() {
               <section className="mt-8" aria-labelledby="titulo-conteudos">
                 <h2 id="titulo-conteudos" className="text-2xl">Conteúdos</h2>
                 <div className="mt-4">
-                  {matriculasQuery.isPending ? (
+                  {!admin && matriculasQuery.isPending ? (
                     <p className="painel px-4 py-5" role="status">Carregando sua matrícula…</p>
                   ) : null}
-                  {!matriculasQuery.isPending && !podeVerConteudo ? (
+                  {!admin && matriculasQuery.isError ? (
+                    <div className="painel px-4 py-5" role="alert">
+                      <p className="text-terracota">Não foi possível verificar sua matrícula.</p>
+                      <button type="button" className="btn-acao mt-4" onClick={() => matriculasQuery.refetch()}>
+                        Tentar novamente
+                      </button>
+                    </div>
+                  ) : null}
+                  {!matriculasQuery.isPending && !matriculasQuery.isError && !podeVerConteudo ? (
                     <p className="painel px-4 py-5">
                       Matricule-se em uma turma aberta para ver os conteúdos.
                     </p>
